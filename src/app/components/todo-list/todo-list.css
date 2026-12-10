@@ -1,0 +1,73 @@
+h2 {
+  color: white;
+  margin-bottom: 20px;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  background: #1e293b;
+  border: 1px solid #334155;
+  padding: 16px 20px;
+  margin-bottom: 14px;
+  border-radius: 14px;
+}
+
+.task-item span {
+  color: #f8fafc;
+  font-size: 15px;
+}
+
+.delete-btn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 9px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}
+
+.empty-message {
+  color: #94a3b8;
+  text-align: center;
+}
+
+
+
+.delete-btn {
+  background: #3b1f2b;
+  color: #f87171;
+  border: 1px solid #7f1d1d;
+  padding: 9px 18px;
+  border-radius: 25px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+  color: white;
+  border-color: #dc2626;
+  transform: translateY(-2px);
+}
+
+
+.empty-message {
+  color: #94a3b8;
+  background: #1e293b;
+  border: 1px dashed #475569;
+  border-radius: 14px;
+  padding: 25px 20px;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 500;
+  margin-top: 15px;
+}

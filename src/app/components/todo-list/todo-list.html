@@ -1,0 +1,11 @@
+
+@for(task of tasks;track $index){
+   <div class="task-item">
+    <span>{{ task }}</span>
+
+    <button class="delete-btn" (click)="deleteTask(task)">Delete</button>
+   </div>
+}@empty{
+    <p class="empty-message">no task found</p>
+}
+

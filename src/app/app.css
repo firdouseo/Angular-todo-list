@@ -1,0 +1,12 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #b31414, #290b97);
+  padding: 50px 20px;
+  box-sizing: border-box;
+}
+
+.app-container {
+  max-width: 600px;
+  margin: 0 auto;
+}
